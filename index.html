@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Circles</title>
+  <link href="styles.css" rel="stylesheet"/>
+  
+</head>
+
+<body>
+  <div id="app">
+    <header id="top-bar">
+      <h1>DeltaEngine</h1>
+    </header>
+
+    <main id="workspace">
+      <canvas id="myCanvas" width="600" height="400"></canvas>
+    </main>
+
+    <footer id="bottom-bar">
+      <button id="toggle-grid">Grid</button>
+      <div id="object-info">Angle: 0° | Radius: 0px</div>
+      <button id="toggle-snap">Snap</button>
+      <label for="colorPicker">Color:</label>
+      <input type="color" id="colorPicker" value="#7c3aed">
+      <button id="clearCanvasBtn">Clear Canvas</button>
+      <button id="addCircleBtn">Add Circle</button>
+      <button id="export-design">Export</button>
+
+      <div id="properties">
+        <label>X:</label>
+        <input type="number" id="posX" step="1" style="width:60px;">
+
+        <label>Y:</label>
+        <input type="number" id="posY" step="1" style="width:60px;">
+
+        <label>Rotation (°):</label>
+        <input type="number" id="rotationInput" step="1" style="width:70px;">
+
+        <label>Scale (x):</label>
+        <input type="number" id="scaleInput" step="0.1" style="width:60px;">
+      </div>
+    </footer>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
